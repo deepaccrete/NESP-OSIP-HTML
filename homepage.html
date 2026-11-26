@@ -3685,13 +3685,14 @@
 
     .osip-qa-card {
       display: flex;
-      align-items: center;
+      flex-direction: column;
+      align-items: flex-start;
       gap: .75rem;
       padding: 1rem;
     }
 
     .osip-qa-icon {
-      font-size: 26px;
+      font-size: 38px;
       flex: 0 0 auto;
     }
 
@@ -4309,7 +4310,7 @@
       font-variation-settings: 'FILL' 0, 'wght' 250, 'GRAD' 0, 'opsz' 24 !important;
     }
 
-    .rd .osip-qa-icon { font-size: 24px !important; }
+    .rd .osip-qa-icon { font-size: 36px !important; }
 
     /* ---- Priority opportunities -------------------------------------------------- */
     .rd #root .osip-opp-grid .opportunity-card {
@@ -5405,11 +5406,51 @@
         </style>
       </section>
 
-      <!-- GIZ feedback #3/#4 (2 Oct 2026): "The purpose of the website is not so clear
-           ... Why OSIP comes almost at last, it should be on the very top" and "I'd put a
-           trust-builder directly on top". Moved here from second-from-last, unchanged.
-           What the platform is now answers the hero, before the reader is asked to choose
-           anything. -->
+      <section class="osip-quickaccess px-6 lg:px-8" style="font-family: Inter, sans-serif;">
+        <div class="max-w-7xl mx-auto">
+          <div class="osip-qa-head">
+            <h2 class="text-[28px] sm:text-[34px] lg:text-[42px] font-bold text-[#111827] leading-tight mb-4"
+              style="font-family: Manrope, sans-serif;">How Can We Help You Today?</h2>
+            <p class="text-[#5f6368] text-[15px] lg:text-[17px] leading-8">Whether you are exploring the Nigerian market
+              for the first time or expanding an existing energy portfolio, OSIP provides the information you need to
+              make informed investment decisions.</p>
+          </div>
+          <div class="osip-qa-grid"><a href="pages/Opportunities.html"
+              class="osip-qa-card group bg-white border border-[#e5e7eb] rounded-sm hover:border-[#004225] hover:shadow-lg transition-all duration-300">
+              <span class="osip-qa-icon material-symbols-outlined text-[#004225]">savings</span>
+              <span
+                class="osip-qa-label font-bold text-[#111827] leading-snug group-hover:text-[#004225] transition-colors"
+                style="font-family: Manrope, sans-serif;">I Want to Invest</span>
+              <span class="osip-qa-arrow material-symbols-outlined text-[18px] text-[#004225]">arrow_forward</span>
+            </a><a href="pages/Regulation.html#pathway"
+              class="osip-qa-card group bg-white border border-[#e5e7eb] rounded-sm hover:border-[#004225] hover:shadow-lg transition-all duration-300">
+              <span class="osip-qa-icon material-symbols-outlined text-[#004225]">gavel</span>
+              <span
+                class="osip-qa-label font-bold text-[#111827] leading-snug group-hover:text-[#004225] transition-colors"
+                style="font-family: Manrope, sans-serif;">I Need Licences &amp; Approvals</span>
+              <span class="osip-qa-arrow material-symbols-outlined text-[18px] text-[#004225]">arrow_forward</span>
+            </a><a href="pages/Data.html"
+              class="osip-qa-card group bg-white border border-[#e5e7eb] rounded-sm hover:border-[#004225] hover:shadow-lg transition-all duration-300">
+              <span class="osip-qa-icon material-symbols-outlined text-[#004225]">insights</span>
+              <span
+                class="osip-qa-label font-bold text-[#111827] leading-snug group-hover:text-[#004225] transition-colors"
+                style="font-family: Manrope, sans-serif;">I Need Data &amp; Insights</span>
+              <span class="osip-qa-arrow material-symbols-outlined text-[18px] text-[#004225]">arrow_forward</span>
+            </a><a href="pages/Contact.html"
+              class="osip-qa-card group bg-white border border-[#e5e7eb] rounded-sm hover:border-[#004225] hover:shadow-lg transition-all duration-300">
+              <span class="osip-qa-icon material-symbols-outlined text-[#004225]">support_agent</span>
+              <span
+                class="osip-qa-label font-bold text-[#111827] leading-snug group-hover:text-[#004225] transition-colors"
+                style="font-family: Manrope, sans-serif;">I Need Help</span>
+              <span class="osip-qa-arrow material-symbols-outlined text-[18px] text-[#004225]">arrow_forward</span>
+            </a></div>
+        </div>
+      </section>
+
+      <!-- About OSIP. Earlier (2 Oct 2026) this "Why OSIP?" block sat directly under the
+           hero per GIZ feedback. Per a later revision the "How Can We Help You Today?"
+           quick-access cards were brought up ahead of it, so the reader is offered the
+           main routes first and the fuller explanation of the platform follows. -->
       <section class="bg-white py-12 sm:py-14 lg:py-20 px-4 sm:px-6 lg:px-8 overflow-hidden"
         style="font-family: Inter, sans-serif;">
         <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
@@ -5474,47 +5515,6 @@
           });
         })();
       </script>
-
-      <section class="osip-quickaccess px-6 lg:px-8" style="font-family: Inter, sans-serif;">
-        <div class="max-w-7xl mx-auto">
-          <div class="osip-qa-head">
-            <h2 class="text-[28px] sm:text-[34px] lg:text-[42px] font-bold text-[#111827] leading-tight mb-4"
-              style="font-family: Manrope, sans-serif;">How Can We Help You Today?</h2>
-            <p class="text-[#5f6368] text-[15px] lg:text-[17px] leading-8">Whether you are exploring the Nigerian market
-              for the first time or expanding an existing energy portfolio, OSIP provides the information you need to
-              make informed investment decisions.</p>
-          </div>
-          <div class="osip-qa-grid"><a href="pages/Opportunities.html"
-              class="osip-qa-card group bg-white border border-[#e5e7eb] rounded-sm hover:border-[#004225] hover:shadow-lg transition-all duration-300">
-              <span class="osip-qa-icon material-symbols-outlined text-[#004225]">savings</span>
-              <span
-                class="osip-qa-label font-bold text-[#111827] leading-snug group-hover:text-[#004225] transition-colors"
-                style="font-family: Manrope, sans-serif;">I Want to Invest</span>
-              <span class="osip-qa-arrow material-symbols-outlined text-[18px] text-[#004225]">arrow_forward</span>
-            </a><a href="pages/Regulation.html#pathway"
-              class="osip-qa-card group bg-white border border-[#e5e7eb] rounded-sm hover:border-[#004225] hover:shadow-lg transition-all duration-300">
-              <span class="osip-qa-icon material-symbols-outlined text-[#004225]">gavel</span>
-              <span
-                class="osip-qa-label font-bold text-[#111827] leading-snug group-hover:text-[#004225] transition-colors"
-                style="font-family: Manrope, sans-serif;">I Need Licences &amp; Approvals</span>
-              <span class="osip-qa-arrow material-symbols-outlined text-[18px] text-[#004225]">arrow_forward</span>
-            </a><a href="pages/Data.html"
-              class="osip-qa-card group bg-white border border-[#e5e7eb] rounded-sm hover:border-[#004225] hover:shadow-lg transition-all duration-300">
-              <span class="osip-qa-icon material-symbols-outlined text-[#004225]">insights</span>
-              <span
-                class="osip-qa-label font-bold text-[#111827] leading-snug group-hover:text-[#004225] transition-colors"
-                style="font-family: Manrope, sans-serif;">I Need Data &amp; Insights</span>
-              <span class="osip-qa-arrow material-symbols-outlined text-[18px] text-[#004225]">arrow_forward</span>
-            </a><a href="pages/Contact.html"
-              class="osip-qa-card group bg-white border border-[#e5e7eb] rounded-sm hover:border-[#004225] hover:shadow-lg transition-all duration-300">
-              <span class="osip-qa-icon material-symbols-outlined text-[#004225]">support_agent</span>
-              <span
-                class="osip-qa-label font-bold text-[#111827] leading-snug group-hover:text-[#004225] transition-colors"
-                style="font-family: Manrope, sans-serif;">I Need Help</span>
-              <span class="osip-qa-arrow material-symbols-outlined text-[18px] text-[#004225]">arrow_forward</span>
-            </a></div>
-        </div>
-      </section>
 
       <!-- HP-04: priority projects.
            The cards are the SAME cards as pages/Opportunities.html: identical markup,
